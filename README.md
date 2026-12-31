@@ -22,13 +22,11 @@ I've landed [100+ changes in the Dart SDK](https://github.com/dart-lang/sdk/comm
 
 ### Past projects
 
-Before I started shifting my focus to languages, I enjoyed building cool demos with Flutter. Here are some of my favorites:
+Before I started shifting my focus to languages, I enjoyed building cool demos with Flutter. Here are some of my favorites from 2020:
 
-- [Simulating 3D in Flutter (2020)](https://x.com/modulovalue/status/1253397391463546887)
-- [An interactive class diagram of Flutter (2020)](https://x.com/modulovalue/status/1289275271107899392)
-- [A Flutter IDE made with Flutter (2020)](https://x.com/modulovalue/status/1231041808437841921)
-- [A cool minimap (2024)](https://x.com/modulovalue/status/1809520407285752019)
-- [A hyperbolic tree, based on research from Xerox PARC in the 90s (2023)](https://x.com/modulovalue/status/1642582438143569923)
+- [Simulating 3D in Flutter](https://x.com/modulovalue/status/1253397391463546887)
+- [An interactive class diagram of Flutter](https://x.com/modulovalue/status/1289275271107899392)
+- [A Flutter IDE made with Flutter](https://x.com/modulovalue/status/1231041808437841921)
 
 Feel free to scroll back through [my X account](https://x.com/modulovalue) for more cool demos!
 
